@@ -1,0 +1,14 @@
+{{/* Expects dict "pages" "title" "id"; lists pages sorted by surname (or sort_name) */}}
+{{ $list := slice }}
+{{ range .pages }}
+    {{ $surname := .Params.sort_name | default (index (last 1 (split .Params.name " ")) 0) }}
+    {{ $list = $list | append (dict "key" (printf "%s %s" $surname .Params.name) "page" .) }}
+{{ end }}
+{{ if $list }}
+<h2 id="{{ .id }}">{{ .title }}</h2>
+<div class="row">
+    {{ range sort $list "key" }}
+        {{ partial "alumni_li" .page }}
+    {{ end }}
+</div>
+{{ end }}

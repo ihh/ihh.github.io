@@ -1,29 +1,10 @@
-{{ partial "header.html" . }}
-{{ partial "navbar.html" . }}
-
-<div class="container">
-    <h1>People</h1>
-    {{ range sort .Pages ".Params.sort_position" }}
-        {{ partial "member_li" . }}
-    {{ end }}
-</div>
-
-{{/* Alumni, sorted by surname */}}
-{{ $alumni := slice }}
-{{ range where .Site.RegularPages "Section" "alumni" }}
-    {{ $surname := .Params.sort_name | default (index (last 1 (split .Params.name " ")) 0) }}
-    {{ $alumni = $alumni | append (dict "key" (printf "%s %s" $surname .Params.name) "page" .) }}
-{{ end }}
-{{ if $alumni }}
-<div class="container">
-    <h1>Alumni</h1>
-    <div class="row">
-    {{ range sort $alumni "key" }}
-        {{ partial "alumni_li" .page }}
-    {{ end }}
-    </div>
-</div>
-{{ end }}
-
-{{ partial "footer_container.html" . }}
-{{ partial "footer.html" . }}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>{{ .Site.Title }}</title>
+<link rel="canonical" href="{{ "/" | absURL }}#people">
+<meta http-equiv="refresh" content="0; url={{ "/" | absURL }}#people">
+</head>
+<body><a href="{{ "/" | absURL }}#people">{{ .Site.Title }}</a></body>
+</html>

@@ -1,4 +1,5 @@
 +++
+phd = true
 id = "oscar"
 name = "Oscar Westesson"
 title = "Oscar Westesson"

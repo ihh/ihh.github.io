@@ -1,0 +1,15 @@
+<section id="papers" class="home-section">
+    <div class="container">
+        <h1>Papers</h1>
+        {{ range (where .Site.RegularPages "Section" "publication").GroupByDate "2006" }}
+        <div class="row" id="pub_list">
+            <div class="col-md-2"><h3>{{ .Key }}</h3></div>
+            <div class="col-md-10">
+                {{ range .Pages.ByDate.Reverse }}
+                    {{ partial "publication_li_detailed" . }}
+                {{ end }}
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</section>

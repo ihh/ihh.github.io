@@ -1,26 +1,10 @@
-{{ partial "header.html" . }}
-{{ partial "navbar.html" . }}
-
-<div class="container">
-    <div class="row">
-        <div class="col-md-12">
-            <h1>Papers</h1>
-
-            {{ range .Pages.GroupByDate "2006" }}
-            <div class="row" id="pub_list">
-                <div class="col-md-2">
-                    <h3>{{ .Key }}</h3>
-                </div>
-                <div class="col-md-10">
-                    {{ range .Pages.ByDate.Reverse }}
-                        {{ partial "publication_li_detailed" . }}
-                    {{ end }}
-                </div>
-            </div>
-            {{ end }}
-        </div>
-    </div>
-</div>
-
-{{ partial "footer_container.html" . }}
-{{ partial "footer.html" . }}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>{{ .Site.Title }}</title>
+<link rel="canonical" href="{{ "/" | absURL }}#papers">
+<meta http-equiv="refresh" content="0; url={{ "/" | absURL }}#papers">
+</head>
+<body><a href="{{ "/" | absURL }}#papers">{{ .Site.Title }}</a></body>
+</html>

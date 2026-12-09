@@ -1,4 +1,5 @@
 +++
+phd = true
 bio = ""
 date = "2021-01-07"
 id = "jordi"

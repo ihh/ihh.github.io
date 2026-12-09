@@ -21,20 +21,20 @@ disableKinds = ["taxonomy", "term"]
 
 [[menu.main]]
   name = "Home"
-  url = "/"
+  url = "/#home"
   weight = 1
 
 [[menu.main]]
   name = "Papers"
-  url = "/publication/"
+  url = "/#papers"
   weight = 2
 
 [[menu.main]]
   name = "Projects"
-  url = "/project/"
+  url = "/#projects"
   weight = 3
 
 [[menu.main]]
   name = "People"
-  url = "/member/"
+  url = "/#people"
   weight = 4
