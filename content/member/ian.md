@@ -37,16 +37,10 @@ title = "Ian Holmes"
 
 [[organizations]]
     name = "UC Berkeley"
-    role = "Professor"
+    role = "Richard Dehmel Distinguished Professor"
 
 +++
-In the [late 80's](https://en.wikipedia.org/wiki/Pipeline_(video_game)) and [early 90's](https://en.wikipedia.org/wiki/Galactic_Dan) I made games (and [still do](https://ianholmes.org/)).
-In the 90's I studied physics, then did a PhD on molecular evolution of transposons in the nematode genome,
-advised by Richard Durbin at the Sanger Institute.
-Then I came to Berkeley (via Los Alamos) to think about RNA.
-
-In 2004 I moved from my first faculty job at Oxford's Department of Statistics (2002-2004) to join the faculty on UC Berkeley,
-going from a postdoc on an exchange visa (1999-2002) to co-chair of the Bioengineering PhD program (2019-23).
+In the [late 80's](https://en.wikipedia.org/wiki/Pipeline_(video_game)) and [early 90's](https://en.wikipedia.org/wiki/Galactic_Dan) I made games. Since then I've mostly worked in bioinformatics, molecular evolution, genomics, and biomolecular engineering. I still make [games](https://ianholmes.org/) sometimes too.
 
 My Berkeley group's research has spanned a broad range of algorithm and tool development for bioinformatics,
 often relating to molecular evolution and comparative genomics.
