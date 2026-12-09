@@ -1,7 +1,7 @@
 +++
 id = "soeren"
-name = "Soeren Moerk"
-title = "Soeren Moerk"
+name = "Søren Mørk"
+title = "Søren Mørk"
 portrait = "/portraits/portrait.jpg"
 [[social]]
     icon = "linkedin"
