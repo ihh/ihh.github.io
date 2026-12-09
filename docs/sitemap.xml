@@ -1,186 +1,144 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
+    <loc>https://ihh.github.io/publication/apollo3/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ihh.github.io/</loc>
-    <lastmod>2021-07-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/variational/</loc>
+    <lastmod>2026-08-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/nestedbd/</loc>
+    <lastmod>2026-03-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/jbrowse2proteins/</loc>
+    <lastmod>2026-01-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/jbrowse2synteny/</loc>
+    <lastmod>2025-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/bilby/</loc>
+    <lastmod>2025-02-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/indels/</loc>
+    <lastmod>2024-08-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/jbrowse2protocol/</loc>
+    <lastmod>2024-08-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/jbrowse2/</loc>
+    <lastmod>2023-04-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/jbrowsejupyter/</loc>
+    <lastmod>2023-01-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/sonification/</loc>
+    <lastmod>2022-06-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/graingenes/</loc>
+    <lastmod>2022-05-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ihh.github.io/publication/cnvpytor/</loc>
+    <lastmod>2021-11-25T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ihh.github.io/publication/jbrowser/</loc>
     <lastmod>2021-07-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/publication/</loc>
-    <lastmod>2021-07-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/member/annabel/</loc>
     <lastmod>2021-06-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/member/</loc>
     <lastmod>2021-06-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/poreover/</loc>
     <lastmod>2021-01-19T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/alumni/</loc>
     <lastmod>2021-01-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/alumni/jordi/</loc>
     <lastmod>2021-01-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/automata/</loc>
     <lastmod>2020-12-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/machineboss/</loc>
     <lastmod>2020-07-19T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/carnaval/</loc>
     <lastmod>2020-07-14T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/post/</loc>
-    <lastmod>2020-01-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/post/research-product-owner/</loc>
-    <lastmod>2020-01-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/alumni/shihab/</loc>
     <lastmod>2020-01-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/apollo/</loc>
     <lastmod>2019-02-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/biomake/</loc>
     <lastmod>2017-11-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/historian/</loc>
     <lastmod>2017-04-15T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/member/ian/</loc>
     <lastmod>2016-07-12T15:52:22+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/alumni/rob/</loc>
     <lastmod>2016-07-12T15:52:22+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/jbrowse/</loc>
     <lastmod>2016-04-12T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/hubbell/</loc>
     <lastmod>2015-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/publication/aav/</loc>
     <lastmod>2015-07-17T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/approach/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/mission/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/research/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/vacancy/vacancy1/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/categories/</loc>
-  </url>
-  
-  <url>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/andrew/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/project/apollo/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/avinash/</loc>
+  </url><url>
     <loc>https://ihh.github.io/member/colin/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/alumni/elliot/</loc>
-  </url>
-  
-  <url>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/eric/</loc>
+  </url><url>
     <loc>https://ihh.github.io/member/garrett/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/project/evolution/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/project/nanopore/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/alumni/peter/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/project/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/project/protein/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/tags/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/alumni/teresa/</loc>
-  </url>
-  
-  <url>
-    <loc>https://ihh.github.io/vacancy/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://ihh.github.io/project/jbrowse/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/kitty/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/lars/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/mitch/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/oscar/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/pete/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/peter/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/project/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/robbradley/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/sharon/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/soeren/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/teresa/</loc>
+  </url><url>
+    <loc>https://ihh.github.io/alumni/yolanda/</loc>
   </url>
-  
 </urlset>

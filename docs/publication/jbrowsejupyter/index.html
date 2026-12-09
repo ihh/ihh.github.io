@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme" content="hugo-academic-group">
+
+    
+    
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://ihh.github.io//js/hugo-academic-group.js"></script>
+
+    <link rel="stylesheet" href="https://ihh.github.io//css/bootstrap.min.css">
+    <script src="https://ihh.github.io//js/bootstrap.min.js"></script>  
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.6.0/styles/default.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-fork-ribbon-css/0.2.2/gh-fork-ribbon.min.css" />
+    
+    
+    <script src="https://ihh.github.io//js/highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+
+
+    <link rel="stylesheet" href="https://ihh.github.io//css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://ihh.github.io//css/academicons.min.css">
+    <link rel="stylesheet" href="https://ihh.github.io//css/biaslab-font.css">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:100,300,400,700|Merriweather:100,400,700|Roboto+Mono">
+    <link rel="stylesheet" href="https://ihh.github.io//css/hugo-academic-group.css">
+
+    
+
+
+    <link rel="shortcut icon" href="https://ihh.github.io//img/favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="https://ihh.github.io/publication/jbrowsejupyter/">
+
+    <title>JBrowse Jupyter: a Python interface to JBrowse 2 | Holmes Lab</title>
+
+</head>
+
+<body>
+<div class="home-anchor" id="home"></div>
+
+
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navbar-main">
+    <div class="container">
+
+        
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target=".navbar-collapse" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+            <div class="navbar-brand">
+                
+                
+            </div>
+        </div>
+
+        
+        <div class="collapse navbar-collapse" id="#navbar-collapse-1">
+
+            
+            <ul class="nav navbar-nav navbar-right">
+                
+                    
+                        <li class="nav-item"><a data-scroll href="https://ihh.github.io/">Home</a></li>
+                    
+                
+                    
+                        <li class="nav-item"><a data-scroll href="https://ihh.github.io/publication/">Papers</a></li>
+                    
+                
+                    
+                        <li class="nav-item"><a data-scroll href="https://ihh.github.io/project/">Projects</a></li>
+                    
+                
+                    
+                        <li class="nav-item"><a data-scroll href="https://ihh.github.io/member/">People</a></li>
+                    
+                
+                
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+
+<div class="container">
+
+    <div class="pub" itemscope itemtype="http://schema.org/CreativeWork">
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="pub-title">
+                    <h1 itemprop="name">JBrowse Jupyter: a Python interface to JBrowse 2</h1>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="pub-authors" itemprop="author">
+                    
+
+<div itemprop="author">
+        
+            
+                
+<span class="author-name">
+    
+        Teresa De Jesus Martinez
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Elliot Hershberg
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Emma Guo
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Garrett Stevens
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Colin Diesh
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Peter Xie
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Caroline Bridge
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Scott Cain
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Robin Haw
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Robert Buels
+    
+</span>,
+            
+                
+<span class="author-name">
+    
+        Lincoln Stein
+    
+</span>,
+            
+            
+                 
+<span class="author-name">
+    
+        Ian Holmes
+    
+</span>
+            
+        
+</div>
+
+
+                </div>
+            </div>
+        </div>
+
+        
+        
+        <div class="row">
+            <div class="col-sm-12">
+                <h3>Abstract</h3>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-sm-12">
+                <p class="pub-abstract" itemprop="text">JBrowse Jupyter is a package that aims to close the gap between Python programming and genomic visualization. Web-based genome browsers are routinely used for publishing and inspecting genome annotations. Historically they have been deployed at the end of bioinformatics pipelines, typically decoupled from the analysis itself. However, emerging technologies such as Jupyter notebooks enable a more rapid iterative cycle of development, analysis and visualization. We have developed a package that provides a Python interface to JBrowse 2&rsquo;s suite of embeddable components, including the primary Linear Genome View. The package enables users to quickly set up, launch and customize JBrowse views from Jupyter notebooks. In addition, users can share their data via Google&rsquo;s Colab notebooks, providing reproducible interactive views. JBrowse Jupyter is released under the Apache License and is available for download on PyPI. Source code and demos are available on GitHub at <a href="https://github.com/GMOD/jbrowse-jupyter">https://github.com/GMOD/jbrowse-jupyter</a>.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-3 pub-row-heading">Publication</div>
+                    <div class="col-xs-12 col-sm-9">Bioinformatics</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="visible-xs space-below"></div>
+
+        
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-3 pub-row-heading">Date</div>
+                    <div class="col-xs-12 col-sm-9" itemprop="datePublished">
+                        
+                        January, 2023
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="visible-xs space-below"></div>
+
+        <div class="row" style="padding-top: 10px">
+            <div class="col-sm-12">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-3 pub-row-heading" style="line-height:34px;">Links</div>
+                    <div class="col-xs-12 col-sm-9">
+
+                        
+
+
+
+
+<a class="btn btn-primary btn-outline" href="https://doi.org/10.1093/bioinformatics/btad032">PDF</a>
+
+
+<a class="btn btn-primary btn-outline" href="https://github.com/GMOD/jbrowse-jupyter">Code</a>
+
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="visible-xs space-below"></div>
+
+        <div class="space-below"></div>
+
+        <div class="article-style"></div>
+
+    </div>
+
+
+</div>
+
+<footer class="site-footer">
+    <div class="container">
+        <p class="powered-by">
+
+            © Ian Holmes, 2020 &middot; 
+
+            Partially powered by the <a href="https://github.com/gcushen/hugo-academic" target="_blank">Academic theme</a> for <a href="http://gohugo.io" target="_blank">Hugo</a>.
+
+            <span class="pull-right"><a href="#home" id="back_to_top"><span class="button_icon"><i class="fa fa-chevron-up fa-2x" aria-hidden="true"></i></span></a></span>
+
+        </p>
+    </div>
+</footer>
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/gsap/1.18.4/TweenMax.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/gsap/latest/plugins/ScrollToPlugin.min.js"></script>
+
+
+
+
+<script type="text/x-mathjax-config">
+ MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });
+</script>
+
+<script type="text/javascript" async
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML">
+</script>
+
+</body>
+</html>
+

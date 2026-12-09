@@ -1,0 +1,19 @@
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<div class="container">
+    <h1>Projects</h1>
+    {{ range sort .Pages ".Params.sort_position" }}
+        <div class="article-list-item">
+            <h3 class="article-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+            {{ with .Params.short_description }}<p class="article-style">{{ . | markdownify }}</p>{{ end }}
+            <p>
+                <a href="{{ .Permalink }}" class="btn btn-primary btn-outline btn-xs">More</a>
+                {{ with .Params.external_link }}<a href="{{ . }}" class="btn btn-primary btn-outline btn-xs">Project site</a>{{ end }}
+            </p>
+        </div>
+    {{ end }}
+</div>
+
+{{ partial "footer_container.html" . }}
+{{ partial "footer.html" . }}

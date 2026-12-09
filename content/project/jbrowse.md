@@ -1,11 +1,12 @@
 +++
 description = ""
-external_link = ""
+external_link = "https://jbrowse.org/"
 image = ""
 participants = []
 project_id = "jbrowse"
-short_description = "Why shouldn't bioinformatics be as easy, intuitive, and collaborative as the rest of the web?"
-title = "Web Genomics"
+short_description = "A fast, modular genome browser for the web, desktop, and Jupyter/R notebooks, with views of synteny and structural variation."
+title = "JBrowse: JavaScript Genome Annotation Browser"
+sort_position = 1
 
 +++
 

@@ -1,4 +1,5 @@
 +++
+sort_position = 4
 bio = ""
 id = "garrett"
 interests = ["Bioinformatics", "Web Development", "Japanese"]

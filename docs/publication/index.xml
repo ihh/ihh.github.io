@@ -1,110 +1,187 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Publications on Holmes Lab</title>
-    <link>https://ihh.github.io/publication/</link>
-    <description>Recent content in Publications on Holmes Lab</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <copyright>&amp;copy; Ian Holmes, 2020 </copyright>
-    <lastBuildDate>Thu, 01 Jul 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://ihh.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>JBrowseR: An R Interface to the JBrowse 2 Genome Browser</title>
-      <link>https://ihh.github.io/publication/jbrowser/</link>
-      <pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/jbrowser/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Pair consensus decoding improves accuracy of neural network basecallers for nanopore sequencing</title>
-      <link>https://ihh.github.io/publication/poreover/</link>
-      <pubDate>Tue, 19 Jan 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/poreover/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A model of indel evolution by finite-state, continuous-time machines</title>
-      <link>https://ihh.github.io/publication/automata/</link>
-      <pubDate>Wed, 02 Dec 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/automata/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Machine Boss: rapid prototyping of bioinformatic automata</title>
-      <link>https://ihh.github.io/publication/machineboss/</link>
-      <pubDate>Sun, 19 Jul 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/machineboss/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Cellular automata simulation of RNA self-replicators</title>
-      <link>https://ihh.github.io/publication/carnaval/</link>
-      <pubDate>Tue, 14 Jul 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/carnaval/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Apollo: democratizing genome annotation</title>
-      <link>https://ihh.github.io/publication/apollo/</link>
-      <pubDate>Sat, 02 Feb 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/apollo/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>BioMake: a GNU make-compatible utility for declarative workflow management</title>
-      <link>https://ihh.github.io/publication/biomake/</link>
-      <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/biomake/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Historian: accurate reconstruction of ancestral sequences and evolutionary rates</title>
-      <link>https://ihh.github.io/publication/historian/</link>
-      <pubDate>Sat, 15 Apr 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/historian/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>JBrowse: a dynamic web platform for genome visualization and analysis</title>
-      <link>https://ihh.github.io/publication/jbrowse/</link>
-      <pubDate>Tue, 12 Apr 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/jbrowse/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Linking statistical and ecological theory: Hubbell&#39;s unified neutral theory of biodiversity as a hierarchical Dirichlet process</title>
-      <link>https://ihh.github.io/publication/hubbell/</link>
-      <pubDate>Thu, 13 Aug 2015 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/hubbell/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AAV ancestral reconstruction library enables selection of broadly infectious viral variants</title>
-      <link>https://ihh.github.io/publication/aav/</link>
-      <pubDate>Fri, 17 Jul 2015 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/publication/aav/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Publications on Holmes Lab</title>
+		<link>https://ihh.github.io/publication/</link>
+		<description>Recent content in Publications on Holmes Lab</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+			<copyright>&amp;copy; Ian Holmes, 2020 </copyright>
+		
+		
+			<lastBuildDate>Thu, 10 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ihh.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Apollo 3: Multi-Species Genome Curation</title>
+				<link>https://ihh.github.io/publication/apollo3/</link>
+				<pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/apollo3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Variational inference in coupled models of amino acid substitution</title>
+				<link>https://ihh.github.io/publication/variational/</link>
+				<pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/variational/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Nested birth-death processes are competitive with parameter-heavy neural networks as time-dependent models of protein evolution</title>
+				<link>https://ihh.github.io/publication/nestedbd/</link>
+				<pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/nestedbd/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Proteins in the Genome Browser: Integration of Phylogenies, Alignments, and Structures With Nucleotide-level Evidence in JBrowse 2</title>
+				<link>https://ihh.github.io/publication/jbrowse2proteins/</link>
+				<pubDate>Mon, 19 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowse2proteins/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Setting up JBrowse 2 for Visualizing Genome Synteny</title>
+				<link>https://ihh.github.io/publication/jbrowse2synteny/</link>
+				<pubDate>Fri, 05 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowse2synteny/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Selective State Space Models Outperform Transformers at Predicting RNA-Seq Read Coverage</title>
+				<link>https://ihh.github.io/publication/bilby/</link>
+				<pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/bilby/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Insertions and Deletions: Computational Methods, Evolutionary Dynamics, and Biological Applications</title>
+				<link>https://ihh.github.io/publication/indels/</link>
+				<pubDate>Thu, 22 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/indels/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Setting Up the JBrowse 2 Genome Browser</title>
+				<link>https://ihh.github.io/publication/jbrowse2protocol/</link>
+				<pubDate>Sat, 10 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowse2protocol/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JBrowse 2: a modular genome browser with views of synteny and structural variation</title>
+				<link>https://ihh.github.io/publication/jbrowse2/</link>
+				<pubDate>Wed, 19 Apr 2023 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowse2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JBrowse Jupyter: a Python interface to JBrowse 2</title>
+				<link>https://ihh.github.io/publication/jbrowsejupyter/</link>
+				<pubDate>Wed, 18 Jan 2023 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowsejupyter/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sonification of Genome Annotations via the Sequence Ontology</title>
+				<link>https://ihh.github.io/publication/sonification/</link>
+				<pubDate>Fri, 24 Jun 2022 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/sonification/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>GrainGenes: a data-rich repository for small grains genetics and genomics</title>
+				<link>https://ihh.github.io/publication/graingenes/</link>
+				<pubDate>Fri, 27 May 2022 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/graingenes/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing</title>
+				<link>https://ihh.github.io/publication/cnvpytor/</link>
+				<pubDate>Thu, 25 Nov 2021 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/cnvpytor/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JBrowseR: An R Interface to the JBrowse 2 Genome Browser</title>
+				<link>https://ihh.github.io/publication/jbrowser/</link>
+				<pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowser/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pair consensus decoding improves accuracy of neural network basecallers for nanopore sequencing</title>
+				<link>https://ihh.github.io/publication/poreover/</link>
+				<pubDate>Tue, 19 Jan 2021 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/poreover/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>A model of indel evolution by finite-state, continuous-time machines</title>
+				<link>https://ihh.github.io/publication/automata/</link>
+				<pubDate>Wed, 02 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/automata/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Machine Boss: rapid prototyping of bioinformatic automata</title>
+				<link>https://ihh.github.io/publication/machineboss/</link>
+				<pubDate>Sun, 19 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/machineboss/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cellular automata simulation of RNA self-replicators</title>
+				<link>https://ihh.github.io/publication/carnaval/</link>
+				<pubDate>Tue, 14 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/carnaval/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Apollo: democratizing genome annotation</title>
+				<link>https://ihh.github.io/publication/apollo/</link>
+				<pubDate>Sat, 02 Feb 2019 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/apollo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>BioMake: a GNU make-compatible utility for declarative workflow management</title>
+				<link>https://ihh.github.io/publication/biomake/</link>
+				<pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/biomake/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Historian: accurate reconstruction of ancestral sequences and evolutionary rates</title>
+				<link>https://ihh.github.io/publication/historian/</link>
+				<pubDate>Sat, 15 Apr 2017 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/historian/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JBrowse: a dynamic web platform for genome visualization and analysis</title>
+				<link>https://ihh.github.io/publication/jbrowse/</link>
+				<pubDate>Tue, 12 Apr 2016 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/jbrowse/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linking statistical and ecological theory: Hubbell&#39;s unified neutral theory of biodiversity as a hierarchical Dirichlet process</title>
+				<link>https://ihh.github.io/publication/hubbell/</link>
+				<pubDate>Thu, 13 Aug 2015 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/hubbell/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AAV ancestral reconstruction library enables selection of broadly infectious viral variants</title>
+				<link>https://ihh.github.io/publication/aav/</link>
+				<pubDate>Fri, 17 Jul 2015 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/publication/aav/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

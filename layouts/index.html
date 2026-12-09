@@ -1,0 +1,21 @@
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<section id="home" class="home-section">
+    <div class="container">
+        <h1>{{ .Site.Title }}</h1>
+        {{ with .Site.Params.intro }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+        <ul class="list-unstyled" style="font-size: 1.4em; line-height: 2em;">
+            {{ range .Site.Menus.main }}
+                {{ if ne .URL "/" }}<li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>{{ end }}
+            {{ end }}
+        </ul>
+        <p>
+            {{ with .Site.Params.address }}{{ . }}<br>{{ end }}
+            {{ with .Site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+        </p>
+    </div>
+</section>
+
+{{ partial "footer_container.html" . }}
+{{ partial "footer.html" . }}

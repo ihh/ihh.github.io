@@ -1,3 +1,4 @@
+{{ if . }}
 {{$authors_len := len . }}
 <div itemprop="author">
         {{if gt $authors_len 1}}
@@ -13,3 +14,4 @@
             {{end}}
         {{end}}
 </div>
+{{ end }}

@@ -1,52 +1,47 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Members on Holmes Lab</title>
-    <link>https://ihh.github.io/member/</link>
-    <description>Recent content in Members on Holmes Lab</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <copyright>&amp;copy; Ian Holmes, 2020 </copyright>
-    <lastBuildDate>Wed, 02 Jun 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://ihh.github.io/member/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Annabel Large</title>
-      <link>https://ihh.github.io/member/annabel/</link>
-      <pubDate>Wed, 02 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/member/annabel/</guid>
-      <description>I&amp;rsquo;m a PhD student in the Bioengineering Graduate Group at UC Berkeley and UC San Francisco. I&amp;rsquo;m working on developing statistical and machine learning models to better characterize and understand the engineering of Adeno-associated viral capsids, specifically what&amp;rsquo;s going on during the process of directed evolution.
-In my free time, I enjoy exploring the Bay Area, folding origami, and a host of podcasts.</description>
-    </item>
-    
-    <item>
-      <title>Ian Holmes</title>
-      <link>https://ihh.github.io/member/ian/</link>
-      <pubDate>Tue, 12 Jul 2016 15:52:22 +0200</pubDate>
-      
-      <guid>https://ihh.github.io/member/ian/</guid>
-      <description>In the 80&amp;rsquo;s, as an 8-bit game developer, I became interested in artificial life. In the 90&amp;rsquo;s I studied physics, then did a PhD on molecular evolution of transposons in the nematode genome, advised by Richard Durbin at the Sanger Institute. Then I came to Berkeley (via Los Alamos) to think about RNA.
-In 2004 I moved from my first faculty job at Oxford&amp;rsquo;s Department of Statistics (2002-2004) to join the faculty on UC Berkeley, going from a postdoc on an exchange visa (1999-2002) to co-chair of the Bioengineering PhD program (2019-23).</description>
-    </item>
-    
-    <item>
-      <title>Colin Diesh</title>
-      <link>https://ihh.github.io/member/colin/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/member/colin/</guid>
-      <description>I&amp;rsquo;m a self-styled &amp;ldquo;bioinformatics software engineer&amp;rdquo; for the JBrowse project. I became involved in bioinformatics in college, and did a senior thesis project analyzing ChIP-seq data. After graduating, I attended the GMOD Summer School in 2013 which introduced me to JBrowse, WebApollo, and the rest.
-As a developer on the JBrowse project, I enjoy the high quality software engineering work that we do, and take pride in making complex data visualization easy and accessible.</description>
-    </item>
-    
-    <item>
-      <title>Garrett Stevens</title>
-      <link>https://ihh.github.io/member/garrett/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://ihh.github.io/member/garrett/</guid>
-      <description>I joined the Holmes Lab as a JBrowse developer in 2018, just before work on JBrowse 2 started. After JBrowse 2 was released, my role switched to working on Apollo, and I am currently the lead developer for Apollo 3.
-Prior to joining the lab, I was a bioinformatics developer at a small startup company. I&amp;rsquo;ve also worked as a technician in a DNA sequencing wet lab.
-I&amp;rsquo;m a remote member of the lab and live in my home state of Utah, so you&amp;rsquo;re not likely to run into me on campus.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Members on Holmes Lab</title>
+		<link>https://ihh.github.io/member/</link>
+		<description>Recent content in Members on Holmes Lab</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+			<copyright>&amp;copy; Ian Holmes, 2020 </copyright>
+		
+		
+			<lastBuildDate>Wed, 02 Jun 2021 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ihh.github.io/member/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Annabel Large</title>
+				<link>https://ihh.github.io/member/annabel/</link>
+				<pubDate>Wed, 02 Jun 2021 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/member/annabel/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m a PhD student in the Bioengineering Graduate Group at UC Berkeley and UC San Francisco. I&amp;rsquo;m working on developing statistical and machine learning models to better characterize and understand the engineering of Adeno-associated viral capsids, specifically what&amp;rsquo;s going on during the process of directed evolution.&lt;/p&gt;&#xA;&lt;p&gt;In my free time, I enjoy exploring the Bay Area, folding origami, and a host of podcasts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ian Holmes</title>
+				<link>https://ihh.github.io/member/ian/</link>
+				<pubDate>Tue, 12 Jul 2016 15:52:22 +0200</pubDate>
+				<guid>https://ihh.github.io/member/ian/</guid>
+				<description>&lt;p&gt;In the 80&amp;rsquo;s, as an 8-bit game developer, I became interested in artificial life.&#xA;In the 90&amp;rsquo;s I studied physics, then did a PhD on molecular evolution of transposons in the nematode genome,&#xA;advised by Richard Durbin at the Sanger Institute.&#xA;Then I came to Berkeley (via Los Alamos) to think about RNA.&lt;/p&gt;&#xA;&lt;p&gt;In 2004 I moved from my first faculty job at Oxford&amp;rsquo;s Department of Statistics (2002-2004) to join the faculty on UC Berkeley,&#xA;going from a postdoc on an exchange visa (1999-2002) to co-chair of the Bioengineering PhD program (2019-23).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colin Diesh</title>
+				<link>https://ihh.github.io/member/colin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/member/colin/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m a self-styled &amp;ldquo;bioinformatics software engineer&amp;rdquo; for the JBrowse project. I&#xA;became involved in bioinformatics in college, and did a senior thesis project&#xA;analyzing ChIP-seq data. After graduating, I attended the GMOD Summer School in&#xA;2013 which introduced me to JBrowse, WebApollo, and the rest.&lt;/p&gt;&#xA;&lt;p&gt;As a developer on the JBrowse project, I enjoy the high quality software&#xA;engineering work that we do, and take pride in making complex data&#xA;visualization easy and accessible. I also enjoy our team and the extended open&#xA;source community we get to help everyday.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Garrett Stevens</title>
+				<link>https://ihh.github.io/member/garrett/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/member/garrett/</guid>
+				<description>&lt;p&gt;I joined the Holmes Lab as a JBrowse developer in 2018, just before work on&#xA;&lt;a href=&#34;https://jbrowse.org/jb2/&#34;&gt;JBrowse 2&lt;/a&gt; started. After JBrowse 2 was released, my&#xA;role switched to working on Apollo, and I am currently the lead developer for&#xA;&lt;a href=&#34;https://apollo.jbrowse.org/&#34;&gt;Apollo 3&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Prior to joining the lab, I was a bioinformatics developer at a small startup&#xA;company. I&amp;rsquo;ve also worked as a technician in a DNA sequencing wet lab.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;m a remote member of the lab and live in my home state of Utah, so you&amp;rsquo;re not&#xA;likely to run into me on campus.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

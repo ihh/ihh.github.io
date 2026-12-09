@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Alumni on Holmes Lab</title>
+		<link>https://ihh.github.io/alumni/</link>
+		<description>Recent content in Alumni on Holmes Lab</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+			<copyright>&amp;copy; Ian Holmes, 2020 </copyright>
+		
+		
+			<lastBuildDate>Thu, 07 Jan 2021 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ihh.github.io/alumni/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Jordi Silvestre-Ryan</title>
+				<link>https://ihh.github.io/alumni/jordi/</link>
+				<pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/jordi/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m a PhD candidate in the &lt;a href=&#34;https://bioegrad.berkeley.edu/&#34;&gt;joint UC Berkeley-UCSF Bioengineering program&lt;/a&gt; and am broadly interested in applications of deep learning to biology.&#xA;During my PhD I&amp;rsquo;ve focused on computational approaches to improve the &lt;a href=&#34;https://www.biorxiv.org/content/10.1101/2020.02.25.956771v1.abstract&#34;&gt;accuracy&lt;/a&gt; of nanopore sequencing.&#xA;I also maintain interests in structural biology and data vizualization, and have developed a tool for making &lt;a href=&#34;https://github.com/jordisr/cellscape&#34;&gt;simplified cartoons of protein structure&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Shihab Dider</title>
+				<link>https://ihh.github.io/alumni/shihab/</link>
+				<pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/shihab/</guid>
+				<description>&lt;p&gt;In college, I worked in the area of structural systems pharmacology, trying to understand the side-effects of common drugs (like Metformin) by examining the structure and function of their putative off-targets. Currently, I am working on algorithms and tools for facilitating genomics on the web, such as in-browser approximate alignment  and track recommendation systems for genomic browsers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Robert Buels</title>
+				<link>https://ihh.github.io/alumni/rob/</link>
+				<pubDate>Tue, 12 Jul 2016 15:52:22 +0200</pubDate>
+				<guid>https://ihh.github.io/alumni/rob/</guid>
+				<description>&lt;p&gt;I got my start in genomics right out of school as a software engineer at the &lt;a href=&#34;https://solgenomics.net/&#34;&gt;Sol Genomics Network&lt;/a&gt;, and I&amp;rsquo;ve been in research software engineering ever since, with one tour of duty in industry at Foundation Medicine.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve been involved with &lt;a href=&#34;https://jbrowse.org/&#34;&gt;JBrowse&lt;/a&gt; since 2012, and now I am the software team lead for JBrowse 2.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;m much more of an engineer and software architect than a scientist, but I understand enough of the science to be dangerous. 😉&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Andrew Uzilov</title>
+				<link>https://ihh.github.io/alumni/andrew/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/andrew/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Avinash Varadarajan</title>
+				<link>https://ihh.github.io/alumni/avinash/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/avinash/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Elliot Hershberg</title>
+				<link>https://ihh.github.io/alumni/elliot/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/elliot/</guid>
+				<description>&lt;p&gt;I am a scientist and engineer with a broad range of experience in the life sciences and genomics. I have worked on problems&#xA;ranging from basic science to technology development. I got my start in research studying the molecular genetics of&#xA;cancer metastasis. After that, I worked on developing vaccines for cancer at the Cancer Vaccine Institute at the&#xA;University of Washington. More recently, I worked as a Research Scientist/Engineer in the Department of Genome Sciences&#xA;at the University of Washington. There, I created a bioinformatics pipeline and web application for oligonucleotide based&#xA;imaging technologies.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Eric Yao</title>
+				<link>https://ihh.github.io/alumni/eric/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/eric/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kitty Gu</title>
+				<link>https://ihh.github.io/alumni/kitty/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/kitty/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lars Barquist</title>
+				<link>https://ihh.github.io/alumni/lars/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/lars/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mitch Skinner</title>
+				<link>https://ihh.github.io/alumni/mitch/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/mitch/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Oscar Westesson</title>
+				<link>https://ihh.github.io/alumni/oscar/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/oscar/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pete Klosterman</title>
+				<link>https://ihh.github.io/alumni/pete/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/pete/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Peter Xie</title>
+				<link>https://ihh.github.io/alumni/peter/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/peter/</guid>
+				<description>&lt;p&gt;I joined the JBrowse team in late 2019 in the midst of getting JBrowse 2 Web ready for release. I have been involved in bioinformatics and software development since college as it was a perfect blend of my major and minor. I started gravitating towards software development in my professional life which lead me to working with JBrowse. As a developer I enjoy working in a closely knit team where each member is passionate about the project and helping out the open source community.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rob Bradley</title>
+				<link>https://ihh.github.io/alumni/robbradley/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/robbradley/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sharon Chao</title>
+				<link>https://ihh.github.io/alumni/sharon/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/sharon/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Soeren Moerk</title>
+				<link>https://ihh.github.io/alumni/soeren/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/soeren/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teresa De Jesus Martinez</title>
+				<link>https://ihh.github.io/alumni/teresa/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/teresa/</guid>
+				<description>&lt;p&gt;As an undergraduate, I quickly became fascinated in the application of computer science to solve biology based problems which led to me to take interest in bioinformatics and biomedical imaging.&lt;/p&gt;&#xA;&lt;p&gt;After completing my degree at Berkeley, I moved to Washington D.C to work as a software engineer. During my time there, I began to experiment with web development tools and devOps to build full stack applications and micro services.&lt;/p&gt;&#xA;&lt;p&gt;I joined the JBrowse team in 2020 right before the first release of JBrowse2. As a developer for the JBrowse project, I really enjoy working and learning from a passionate team of individuals collaborating to provide the open source community with high quality software.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Yolanda Shen</title>
+				<link>https://ihh.github.io/alumni/yolanda/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ihh.github.io/alumni/yolanda/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
