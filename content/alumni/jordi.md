@@ -25,6 +25,11 @@ title = "Jordi Silvestre-Ryan"
     icon_pack = "ai"
     link = "https://scholar.google.com/citations?user=mhVSDREAAAAJ&hl=en"
 
+[[social]]
+    icon = "linkedin"
+    icon_pack = "fa"
+    link = "https://www.linkedin.com/in/silvestreryan/"
+
 [[education]]
     course = "MS in Biophysics"
     institution = 'University of California, San Francisco'
