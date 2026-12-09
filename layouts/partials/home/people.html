@@ -2,9 +2,11 @@
     <div class="container">
         <h1>People</h1>
         <h2 id="current">Current</h2>
+        <div class="row">
         {{ range sort (where .Site.RegularPages "Section" "member") ".Params.sort_position" }}
-            {{ partial "member_li" . }}
+            {{ partial "alumni_li" . }}
         {{ end }}
+        </div>
         {{ $alumni := where .Site.RegularPages "Section" "alumni" }}
         {{ partial "home/alumni_group" (dict "id" "phds" "title" "PhDs" "pages" (where $alumni "Params.phd" true)) }}
         {{ partial "home/alumni_group" (dict "id" "alumni" "title" "Alumni" "pages" (where $alumni "Params.phd" "!=" true)) }}
