@@ -15,11 +15,6 @@ title = "Colin Diesh"
     link = "mailto:colin.diesh@gmail.com"
 
 [[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = "//twitter.com/cmdcolin"
-
-[[social]]
     icon = "github"
     icon_pack = "fa"
     link = "//github.com/cmdcolin"

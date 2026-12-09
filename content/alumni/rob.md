@@ -19,11 +19,6 @@ title = "Robert Buels"
     icon_pack = "fa"
     link = "//github.com/rbuels"
 
-[[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = "//twitter.com/rbuels"
-
 [[education]]
     course = "Master of Engineering in Computer Engineering"
     institution = 'Cornell University'

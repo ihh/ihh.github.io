@@ -14,11 +14,6 @@ title = "Elliot Hershberg"
     link = "mailto:eahershberg@gmail.com"
 
 [[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = "//twitter.com/ElliotHershberg"
-
-[[social]]
     icon = "github"
     icon_pack = "fa"
     link = "//github.com/elliothershberg"

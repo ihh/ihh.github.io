@@ -19,11 +19,6 @@ title = "Shihab Dider"
     icon_pack = "fa"
     link = "https://github.com/shihabdider"
 
-[[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = ""
-
 [[education]]
     course = "BA in Chemistry and Bioinformatics"
     institution = 'City University of New York, Hunter College'

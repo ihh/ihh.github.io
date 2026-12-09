@@ -20,11 +20,6 @@ title = "Ian Holmes"
     icon_pack = "fa"
     link = "//github.com/ihh"
 
-[[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = "//twitter.com/ianholmes"
-
 [[education]]
     course = "PhD in Genetics"
     institution = 'University of Cambridge'

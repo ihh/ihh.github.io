@@ -15,12 +15,6 @@ title = "Teresa De Jesus Martinez"
     link = "tere486martinez@gmail.com"
 
 [[social]]
-    icon = "twitter"
-    icon_pack = "fa"
-    link = "https://twitter.com/teresa_m856"
-
-
-[[social]]
     icon = "github"
     icon_pack = "fa"
     link = "https://github.com/teresam856"
