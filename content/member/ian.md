@@ -40,7 +40,7 @@ title = "Ian Holmes"
     role = "Professor"
 
 +++
-In the 80's, as an 8-bit game developer, I became interested in artificial life.
+In the [late 80's](https://en.wikipedia.org/wiki/Pipeline_(video_game)) and [early 90's](https://en.wikipedia.org/wiki/Galactic_Dan) I made games (and [still do](https://ianholmes.org/)).
 In the 90's I studied physics, then did a PhD on molecular evolution of transposons in the nematode genome,
 advised by Richard Durbin at the Sanger Institute.
 Then I came to Berkeley (via Los Alamos) to think about RNA.
